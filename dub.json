@@ -1,0 +1,12 @@
+{
+	"authors": [
+		"Sergei Giniatulin"
+	],
+	"copyright": "Copyright © 2025, Sergei Giniatulin",
+	"dependencies": {
+		"chitra": "~>0.3.0"
+	},
+	"description": "Geometric shapes",
+	"license": "MIT",
+	"name": "shape_plot"
+}
